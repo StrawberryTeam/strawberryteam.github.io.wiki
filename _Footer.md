@@ -1,4 +1,7 @@
 
+
+这里是 Strawberry Team Member 文档专区
+
 ***
 
-Strawberry Team 合作开发规约
+_若要了解 Strawberry 请点击 [Strawberry Home Page](https://strawberryteam.github.io)_
