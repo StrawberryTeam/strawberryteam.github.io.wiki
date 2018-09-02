@@ -43,9 +43,9 @@ service mongod start|stop|restart
 
 #### 完成服务器认证
 
->_Windows 10 请先安装 [VirtualBox-5.1.26-117224-Win](http://cms-2017.cdn.xwg.cc/VirtualBox-5.1.26-117224-Win.exe) 在继续操作_
+>_Windows 10 请先安装 VirtualBox-5.1.26-117224-Win 在继续操作_
 
-* 安装 Vagrnat 客户端 http://cms-2017.cdn.xwg.cc/vagrant_1.9.7_x86_64.msi
+* 安装 Vagrnat 客户端 
 
 * 下载 php.dev.box  开发环境包 _停止下载_
 
@@ -72,8 +72,8 @@ service mongod start|stop|restart
    # 80端口 映射
    config.vm.network :forwarded_port, guest: 80, host: 80
    # 本机的 磁盘映射
-   config.vm.synced_folder "C:/Users/zackl/Sites", "/home/wwwroot" # web 环境目录
-   config.vm.synced_folder "C:/Users/zackl/Sites/_config", "/usr/local/nginx/conf/vhost" # nginx 配置文件目录至本机
+   config.vm.synced_folder "C:/Users/YOUR_NAME/Sites", "/home/wwwroot" # web 环境目录
+   config.vm.synced_folder "C:/Users/YOUR_NAME/Sites/_config", "/usr/local/nginx/conf/vhost" # nginx 配置文件目录至本机
    ### 如需将 nginx 配置文件目录放在本机，需要配置以下项目 ###
    # 配置重启nginx 等待磁盘映射加载完成后 重新读取配置文件
    $script = <<-SCRIPT
@@ -109,7 +109,7 @@ service mongod start|stop|restart
   StrictHostKeyChecking no
   PasswordAuthentication no
   # 使用该 key 进行登录 
-  IdentityFile C:/Users/zackl/Documents/Vagrant/php.dev/.vagrant/machines/default/virtualbox/private_key
+  IdentityFile C:/Users/YOUR_NAME/Documents/Vagrant/php.dev/.vagrant/machines/default/virtualbox/private_key
   IdentitiesOnly yes
   LogLevel FATAL
 ```
@@ -165,7 +165,7 @@ service mongod start|stop|restart
 
 ### Git For Windows 安装
 
-http://cms-2017.cdn.xwg.cc/Git-2.13.3-64-bit.exe
+下载 Git Fro Windows
 
 安装选项 选择 Use Git from Git Bash only 时 以下所有内容需要在 右键 - Git Bash Here 内操作
 
