@@ -133,7 +133,7 @@ service mongod start|stop|restart
 
 * 绑定 hosts
 ```bash
- 192.168.56.102 winterspring0.xwg.cc
+ 192.168.56.102 yourname.com
 ```
 
 >Windows 下可建立 start.cmd 快速开启
